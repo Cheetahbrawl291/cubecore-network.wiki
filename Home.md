@@ -1,0 +1,1 @@
+Welcome to the Community! Hi I am Cheetah I am planning to Run a MC Server in 2026! If you want updates and more Join the Discord Server through the Official Website! Anyways This Server Could use some people!
